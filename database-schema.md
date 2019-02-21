@@ -1,7 +1,7 @@
 | youtube                                        |           |                                |
 |------------------------------------------------|-----------|--------------------------------|
 |                                                |           |                                |
-| ##`users`                                     |           |                                |
+| `##users`                                     |           |                                |
 | column name                                    | data type | details                        |
 | `id`                                           | integer   | not null, primary key          |
 | `name`                                         | string    | not null                       |
