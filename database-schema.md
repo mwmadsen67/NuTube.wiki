@@ -1,6 +1,5 @@
-##users
-
 |------------------------------------------------|-----------|--------------------------------|
+| ##users                                        |           |                                |
 | column name                                    | data type | details                        |
 | `id`                                           | integer   | not null, primary key          |
 | `name`                                         | string    | not null                       |
@@ -12,10 +11,8 @@
 |                                                |           |                                |
 | + index on email, unique: true                 |           |                                |
 | + index on session_token, unique: true         |           |                                |
-|------------------------------------------------|-----------|--------------------------------|
-
-##videos
-|------------------------------------------------|-----------|--------------------------------|
+|                                                |           |                                |
+| ##'videos'                                     |           |                                |
 | column name                                    | data type | details                        |
 | `id`                                           | integer   | not null, primary key          |
 | `title`                                        | string    | not null                       |
