@@ -10,15 +10,16 @@ NewTube, a YouTube clone, is a video sharing application that allows users to up
   + Users can't use certain features without logging in (creating videos, likes & dislikes)
 
 ### 3. Videos (03/02/2019, 2 days)
-  + Logged in users can upload videos
+  + Logged in users can upload and delete their own videos
   + Users can view a list of videos
+  + Users can edit description of their own videos
 
 ### 4. Likes & Dislikes (03/04/2019, 2 days)
   + Logged in users can like and dislike videos
   + The like and dislike count is displayed for each video
 
 ### 5. Comments (03/06/2019, 2 days)
-  + Logged in users can comment on videos
+  + Logged in users can comment on videos, and delete their own comments
   + Comments are displayed underneath videos
 
 ### 6. Search Users (03/08/2019, 2 days)
