@@ -28,13 +28,13 @@
 + index on `user_id`
   
 ## `likes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `video_id`        | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name       | data type | details                                |
+|:------------------|:---------:|:---------------------------------------|
+| `id`              | integer   | not null, primary key                  |
+| `user_id`         | integer   | not null, indexed, unique, foreign key |
+| `video_id`        | integer   | not null, indexed, unique, foreign key |             
+| `created_at`      | datetime  | not null                               |
+| `updated_at`      | datetime  | not null                               |
 
 + `user_id` references `users`  
 + `video_id` references `videos`
@@ -42,13 +42,13 @@
 + index on `:user_id, unique: true`
 
 ## `dislikes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `video_id`        | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name       | data type | details                                |
+|:------------------|:---------:|:---------------------------------------|
+| `id`              | integer   | not null, primary key                  |
+| `user_id`         | integer   | not null, indexed, unique, foreign key |
+| `video_id`        | integer   | not null, indexed, unique, foreign key |             
+| `created_at`      | datetime  | not null                               |
+| `updated_at`      | datetime  | not null                               |
 
 + `user_id` references `users`  
 + `video_id` references `videos`
@@ -81,13 +81,13 @@
 + `video_id` references `videos`
   
 ## `upvotes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `comment_id`      | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name       | data type | details                                |
+|:------------------|:---------:|:---------------------------------------|
+| `id`              | integer   | not null, primary key                  |
+| `user_id`         | integer   | not null, indexed, unique, foreign key |
+| `comment_id`      | integer   | not null, indexed, unique, foreign key |             
+| `created_at`      | datetime  | not null                               |
+| `updated_at`      | datetime  | not null                               |
 
 + `user_id` references `users`  
 + `comment_id` references `comments`
@@ -95,13 +95,13 @@
 + index on `:user_id, unique: true`
 
 ## `downvotes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `comment_id`      | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name       | data type | details                                |
+|:------------------|:---------:|:---------------------------------------|
+| `id`              | integer   | not null, primary key                  |
+| `user_id`         | integer   | not null, indexed, unique, foreign key |
+| `comment_id`      | integer   | not null, indexed, unique, foreign key |             
+| `created_at`      | datetime  | not null                               |
+| `updated_at`      | datetime  | not null                               |
 
 + `user_id` references `users`  
 + `comment_id` references `comments`
