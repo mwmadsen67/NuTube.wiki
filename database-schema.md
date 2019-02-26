@@ -20,6 +20,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
+| `length`             | integer   | not null                       |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -39,7 +40,6 @@
 + `user_id` references `users`  
 + `video_id` references `videos`
 + index on `[:video_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
 
 ## `dislikes`
 | column name       | data type | details                                |
@@ -53,7 +53,6 @@
 + `user_id` references `users`  
 + `video_id` references `videos`
 + index on `[:video_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
 
 ## `comments`
 | column name       | data type | details                        |
@@ -92,7 +91,6 @@
 + `user_id` references `users`  
 + `comment_id` references `comments`
 + index on `[:comment_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
 
 ## `downvotes`
 | column name       | data type | details                                |
@@ -106,4 +104,3 @@
 + `user_id` references `users`  
 + `comment_id` references `comments`
 + index on `[:comment_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
