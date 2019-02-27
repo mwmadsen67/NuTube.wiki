@@ -22,12 +22,20 @@
 
 ### `likes`
 + `POST /api/videos/:video_id/likes` - like a video
-+ `DELETE /api/videos/:video_id/likes` - unlike a video
++ `DELETE /api/videos/:video_id/likes` - remove like from video
 
 ### `dislikes`
 + `POST /api/videos/:video_id/dislikes` - dislike a video
-+ `DELETE /api/videos/:video_id/dislikes` - undislike a video
++ `DELETE /api/videos/:video_id/dislikes` - remove dislike from video
 
 ### `comments`
-+ `POST /api/videos/comments` - creates a comment
-+ `DELETE /api/videos/comments/:id` - remove a comment
++ `POST /api/videos/:video_id/comments` - creates a comment
++ `DELETE /api/videos/:video_id/comments/:id` - remove a comment
+
+### `upvotes`
++ `POST /api/videos/:video_id/comments/:comment_id/upvotes` - upvote a comment
++ `DELETE /api/videos/:video_id/comments/:comment_id/upvotes` - remove upvote from comment
+
+### `downvotes`
++ `POST /api/videos/:video_id/comments/:comment_id/downvotes` - downvote a comment
++ `DELETE /api/videos/:video_id/comments/:comment_id/downvotes` - remove downvote from comment
