@@ -12,6 +12,7 @@ NewTube, a YouTube clone, is a video sharing application that allows users to up
 ### 3. Videos (03/02/2019, 2 days)
   + Logged in users can upload and delete their own videos
   + Users can view a list of videos
+  + Videos have their own page, have play/pause functionality
   + Users can edit description of their own videos
 
 ### 4. Likes & Dislikes (03/04/2019, 2 days)
