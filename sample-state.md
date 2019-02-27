@@ -7,8 +7,8 @@
         title: "Cat Compilation 57",
         description: "These cats are real crazy this time",
         userId: 9,
-        likerIds: [9],
-        dislikerIds: [18],
+        likes: 1,
+        dislikes: 1,
         commentIds: [1]
       },
       2: {
@@ -16,8 +16,8 @@
         title: "DOG COMPILATION DOGS R BETTER THAN CATS!!",
         description: "I LOVE DOGS CATS SUCK!!"
         userId: 18,
-        likerIds: [],
-        dislikerIds: [],
+        likes: 0,
+        dislikes: 0,
         commentIds: []
       },
       3: {
@@ -25,8 +25,8 @@
         title: "People doing stuff",
         description: "The title speaks for itself"
         userId: 9,
-        likerIds: [9, 18],
-        dislikerIds: [],
+        likes: 2,
+        dislikes: 0,
         commentIds: [2, 3]
       }
     },
@@ -44,8 +44,8 @@
         id: 25,
         username: "Betsy McChetsky"
         email: "local_watch_dog@usa.gov",
-        authoredChirpIds: [2],
-        likedChirpIds: [3],
+        authoredVideoIds: [2],
+        likedVideoIds: [3],
         dislikedVideoIds: [1],
         commentedIds: [1, 2]
       }
@@ -56,24 +56,24 @@
         body: "Cats r smelly and so r u",
         userId: 18,
         videoId: 1
-        upvoterIds: [],
-        downvoterIds: []
+        upvotes: 0,
+        downvotes: 0
       },
       2: {
         id: 2,
         body: "cool",
         userId: 18,
         videoId: 3,
-        upvoterIds: [],
-        downvoterIds: []
+        upvotes: 0,
+        downvotes: 0
       },
       3: {
         id: 3,
         body: "Thanks for watching fam!",
         userId: 9,
         videoId: 3,
-        upvoterIds: [],
-        downvoterIds: []
+        upvotes: 0,
+        downvotes: 0
       }
     },
   },
