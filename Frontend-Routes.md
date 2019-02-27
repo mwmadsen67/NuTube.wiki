@@ -23,3 +23,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `VideoForm`
 + `/videos/:videoId`
   + `VideoShow`
+  + `CommentIndex`
+    + `CommentIndexItem`
